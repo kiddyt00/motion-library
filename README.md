@@ -74,7 +74,7 @@ motion-library/
 │   ├── shotcraft/       158 个 demo 组件 + _fixtures（**尚未可安装**）
 │   ├── recipes/         124 份镜头配方 markdown（中文动效拆解）
 │   └── assets/          shotcraft 共享组件
-├── docs/index.json      949 条归一化目录（供站点 / agent / MCP 使用）
+├── docs/index.json      950 条归一化目录（含适配性字段，供站点 / agent / MCP 使用）
 ├── licenses/            上游许可全文
 ├── scripts/sync.mjs     从上游重新同步并重建 registry
 ├── LICENSE              MIT（本仓库自身）+ 三种许可的目录对应表
@@ -132,6 +132,72 @@ demo 里的  ../../_fixtures/Polish          →  @/lib/shotcraft/Polish
 
 ---
 
+## 适配性字段（适合 / 不适合）
+
+每条都回答两个问题：**这片子缺什么就该找它**、**为什么不是它的近邻**。
+
+| 字段 | 类型 | 含义 | 值来自 |
+|---|---|---|---|
+| `useFor` | string | 适合什么：哪种片子、哪个节拍 | shotcraft 原配方 / remocn 上游 `use` |
+| `avoidFor` | string | 不适合什么 + 换成谁 | shotcraft 125 条为人工撰写；remocn 为上游 `avoid` |
+| `useTags` | string[] | 3 个短标签，给检索用 | 人工撰写 |
+| `beat` | string | 节拍位：`钩子` `铺垫` `演示` `过渡` `收尾` | 人工撰写 |
+
+```json
+{
+  "slug": "wipe-transitions",
+  "useFor": "新旧页都不动、一条几何边界扫过完成交接的通用转场；不依赖构图里有合适元素",
+  "avoidFor": "不是需要元素亲缘的转场（→ `circle-match-iris`）；也不是高能爆点（→ `tear-streak-transitions`）。它是「哪儿都能用」的兜底，不是亮点。",
+  "useTags": ["几何擦除", "通用转场", "不用构图"],
+  "beat": "过渡"
+}
+```
+
+写法规矩（借自 [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) 的 `STYLE.md` §1）：
+
+- **正向一句 + 三条「不是」**。只写「适合」等于没写——九成误用发生在近邻之间，不是发生在八竿子打不着的东西之间。
+- **`avoidFor` 里的反引号只有一个含义：本库组件 slug**。参数写 `props.x`，示例值写「」，否则下游分不清它是不是可跳转的组件。
+- **指针必须指得着**。`→ `slug`` 必须能在 `docs/index.json` 里查到，指不到就别写——指向不存在的组件比不指更糟。
+
+覆盖情况：950 条里 **125 条**（video-shotcraft）是人工撰写的完整四件套；
+remocn 的 825 条目前只有上游那一句英文 `use` / `avoid`，还没有结构化的「三条不是」。
+**上游没有的字段一律留空，不推导**——推导出来的「不适合」会直接把选型带偏。
+
+---
+
+## 适配性字段（适合 / 不适合）
+
+每条都回答两个问题：**这片子缺什么就该找它**、**为什么不是它的近邻**。
+
+| 字段 | 类型 | 含义 | 值来自 |
+|---|---|---|---|
+| `useFor` | string | 适合什么：哪种片子、哪个节拍 | shotcraft 原配方 / remocn 上游 `use` |
+| `avoidFor` | string | 不适合什么 + 换成谁 | shotcraft 125 条为人工撰写；remocn 为上游 `avoid` |
+| `useTags` | string[] | 3 个短标签，给检索用 | 人工撰写 |
+| `beat` | string | 节拍位：`钩子` `铺垫` `演示` `过渡` `收尾` | 人工撰写 |
+
+```json
+{
+  "slug": "wipe-transitions",
+  "useFor": "新旧页都不动、一条几何边界扫过完成交接的通用转场；不依赖构图里有合适元素",
+  "avoidFor": "不是需要元素亲缘的转场（→ `circle-match-iris`）；也不是高能爆点（→ `tear-streak-transitions`）。它是「哪儿都能用」的兜底，不是亮点。",
+  "useTags": ["几何擦除", "通用转场", "不用构图"],
+  "beat": "过渡"
+}
+```
+
+写法规矩（借自 [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) 的 `STYLE.md` §1）：
+
+- **正向一句 + 三条「不是」**。只写「适合」等于没写——九成误用发生在近邻之间，不是发生在八竿子打不着的东西之间。
+- **`avoidFor` 里的反引号只有一个含义：本库组件 slug**。参数写 `props.x`，示例值写「」，否则下游分不清它是不是可跳转的组件。
+- **指针必须指得着**。`→ `slug`` 必须能在 `docs/index.json` 里查到，指不到就别写——指向不存在的组件比不指更糟。
+
+覆盖情况：950 条里 **125 条**（video-shotcraft）是人工撰写的完整四件套；
+remocn 的 825 条目前只有上游那一句英文 `use` / `avoid`，还没有结构化的「三条不是」。
+**上游没有的字段一律留空，不推导**——推导出来的「不适合」会直接把选型带偏。
+
+---
+
 ## 同步上游
 
 ```bash
@@ -186,3 +252,7 @@ Remotion 的打包器**不读** tsconfig paths，还需在 `remotion.config.ts` 
 - [x] 从 demo 源码回填 shotcraft 的真实时长（122 条来自 `*_DURATION`，4 条来自配方 frontmatter，**0 残留**）
 - [x] 重新校准 remocn 的叙事角色推导（改为分类底图 + 关键词，上限 2 个角色，19 条诚实标为未归类）
 - [x] 回填上游人读标题（824 条从 registry `title` 回填，如 `a-to-z` → `a to Z`）
+- [x] 125 条 shotcraft 补 `useTags` / `avoidFor` / `beat` 并写进 `docs/index.json`（2026-12-11）
+- [ ] remocn 825 条补 `notThis`（三条「不是」+ `instead` 指针），只做 Top 50
+- [x] 125 条 shotcraft 补 `useTags` / `avoidFor` / `beat` 并写进 `docs/index.json`（2026-12-11）
+- [ ] remocn 825 条补 `notThis`（三条「不是」+ `instead` 指针），只做 Top 50
