@@ -128,6 +128,32 @@ node scripts/sync.mjs --check    # 只比对，不写入（看哪些条目上游
 
 ---
 
+## 常见问题
+
+**`npm error ERESOLVE ... peer react`**
+
+组件条目的 `dependencies` 里含 `remotion` 与 `@remotion/google-fonts`，CLI 会替你 `npm install` 它们。
+如果你的项目**缺 `react-dom`**，npm 会去装最新的 `react-dom`（如 19.x），与项目里的 `react@18` 冲突。
+
+修：装之前先确保 React 三件套齐全且版本一致：
+
+```bash
+npm i react@18 react-dom@18
+```
+
+或用 `--legacy-peer-deps` 让 shadcn 跳过严格 peer 校验（不推荐，可能装出坏树）。
+
+**`@ml` 命令报 registry 不存在**
+
+命名空间是 shadcn CLI **3.0+** 特性。用 `npx shadcn@latest`，别用本地全局的旧版。
+
+**装了但是空白 / 报 `Cannot find module '@/lib/remocn/...'`**
+
+检查 `tsconfig.json` 的 `paths` 里有 `"@/*": ["./src/*"]`，且 `components.json` 的 `aliases.lib` 指向 `@/lib`。
+Remotion 的打包器**不读** tsconfig paths，还需在 `remotion.config.ts` 里配同样别名。
+
+---
+
 ## 路线图
 
 - [ ] 把 shotcraft 的 124 条封装为 registry 条目（需处理 `_fixtures` 相对路径与共享依赖）
