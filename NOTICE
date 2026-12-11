@@ -33,15 +33,25 @@
 - 官网：https://vincentwei1021.github.io/video-shotcraft/
 - 版权：Copyright Vincentwei1021 及贡献者
 - 许可：**Apache License 2.0**（全文见 [`licenses/LICENSE-shotcraft.txt`](./licenses/LICENSE-shotcraft.txt)）
-- 收录范围：`src/shotcraft/`（158 个 demo 组件与 `_fixtures`）、`src/recipes/`（124 份镜头配方 markdown）、`src/assets/lib/`（共享组件）
+- 收录范围：`src/shotcraft/`（158 个 demo 组件与 `_fixtures`）、`src/recipes/`（124 份镜头配方 markdown）、`src/assets/lib/`（共享组件）、`registry/` 中 126 个 `shot-*` 与 `shotcraft-core` 条目
 
 > 上游仓库未提供 `NOTICE` 文件，故本仓库无第三方向上 NOTICE 需要转述（Apache-2.0 §4(d) 仅在上游存在 NOTICE 时触发）。
 
 ### 本仓库对其所做的修改
 
-1. **仅做收录与目录重组**：文件从上游 `demos/`、`references/shots/`、`assets/lib/` 平移到本仓库 `src/shotcraft/`、`src/recipes/`、`src/assets/lib/`。
-2. **未修改任何 demo 组件或配方文档的源码内容**，与上游快照逐字节一致。
-3. **尚未封装为可安装的 registry 条目** —— `src/shotcraft/` 目前仅作阅读参考，不能通过 `npx shadcn add` 安装。封装计划见 README 的「路线图」。
+> 依 Apache-2.0 §4(b) 要求，此处声明对原作品的修改。原始文件保留在 `src/`，未改动；
+> 修改只发生在 `registry/` 分发的副本中。
+
+1. **目录重组**（无内容变更）：文件从上游 `demos/`、`references/shots/`、`assets/lib/`
+   平移到本仓库 `src/shotcraft/`、`src/recipes/`、`src/assets/lib/`。`src/` 下的内容与上游快照逐字节一致。
+2. **导入路径改写**（仅 `registry/` 内）：demo 源码中的相对路径共享导入被改写为固定别名，否则装到用户项目后会失效：
+   - `../../_fixtures/<Name>` → `@/lib/shotcraft/<Name>`
+   - `../../_textures/live-layout.json` → `@/lib/shotcraft/live-layout.json`
+   - `../../../assets/lib/ClipCard` → `@/lib/shotcraft/clip-card`
+3. **重新组织为 registry 条目**（仅 `registry/` 内）：125 条 shot 各成一条；
+   8 个共享文件打包为基座包 `shotcraft-core`；条目 `name` 统一加 `shot-` 前缀以避免与 remocn 冲突。
+4. **未修改任何组件的渲染逻辑、视觉或文案**。改写仅为导入路径与打包结构。
+5. **配方卡 markdown 未做任何修改**，原文照录于 `src/recipes/`。
 
 ---
 

@@ -3,7 +3,7 @@
  "snapshot": "2026-12-11",
  "registry": "https://remotion.shadouyou.cloud/r/{name}.json",
  "namespace": "@ml",
- "count": 949,
+ "count": 950,
  "sources": {
   "remocn": {
    "title": "Remocn",
@@ -18,9 +18,10 @@
    "repo": "https://github.com/Vincentwei1021/video-shotcraft",
    "site": "https://vincentwei1021.github.io/video-shotcraft/",
    "license": "Apache-2.0",
-   "count": 124,
-   "installable": false,
-   "note": "目前仅提供阅读参考与配方卡，尚未封装为 registry 条目"
+   "count": 125,
+   "installable": true,
+   "note": "已封装为 registry 条目（125 条），name 前缀 shot-",
+   "registryCount": 127
   }
  },
  "narrativeZh": {
@@ -14198,11 +14199,12 @@
    ],
    "form": "camera",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-basic-3d-scene",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/camera/basic-3d-scene.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-basic-3d-scene"
   },
   {
    "id": "shotcraft:camera/crash-zoom-punch",
@@ -14215,11 +14217,12 @@
    ],
    "form": "camera",
    "durationFrames": 126,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-crash-zoom-punch",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/camera/crash-zoom-punch.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-crash-zoom-punch"
   },
   {
    "id": "shotcraft:camera/cursor-flyover",
@@ -14232,11 +14235,12 @@
    ],
    "form": "camera",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-cursor-flyover",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/camera/cursor-flyover.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-cursor-flyover"
   },
   {
    "id": "shotcraft:camera/depth-layer-moves",
@@ -14249,11 +14253,12 @@
    ],
    "form": "camera",
    "durationFrames": 165,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-depth-layer-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/camera/depth-layer-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-depth-layer-moves"
   },
   {
    "id": "shotcraft:camera/graze-face-tour",
@@ -14266,11 +14271,12 @@
    ],
    "form": "camera",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-graze-face-tour",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/camera/graze-face-tour.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-graze-face-tour"
   },
   {
    "id": "shotcraft:camera/overhead-camera-moves",
@@ -14283,11 +14289,12 @@
    ],
    "form": "camera",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-overhead-camera-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/camera/overhead-camera-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-overhead-camera-moves"
   },
   {
    "id": "shotcraft:camera/space-camera-moves",
@@ -14300,11 +14307,12 @@
    ],
    "form": "camera",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-space-camera-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/camera/space-camera-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-space-camera-moves"
   },
   {
    "id": "shotcraft:camera/steep-tilt-glide",
@@ -14317,11 +14325,12 @@
    ],
    "form": "camera",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-steep-tilt-glide",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/camera/steep-tilt-glide.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-steep-tilt-glide"
   },
   {
    "id": "shotcraft:camera/tension-camera-moves",
@@ -14334,11 +14343,12 @@
    ],
    "form": "camera",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-tension-camera-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/camera/tension-camera-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-tension-camera-moves"
   },
   {
    "id": "shotcraft:camera/terminal-3d",
@@ -14351,11 +14361,12 @@
    ],
    "form": "camera",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-terminal-3d",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/camera/terminal-3d.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-terminal-3d"
   },
   {
    "id": "shotcraft:data/before-after-slider-scrub",
@@ -14368,11 +14379,12 @@
    ],
    "form": "data",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-before-after-slider-scrub",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/data/before-after-slider-scrub.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-before-after-slider-scrub"
   },
   {
    "id": "shotcraft:data/chart-live-moves",
@@ -14385,11 +14397,12 @@
    ],
    "form": "data",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-chart-live-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/data/chart-live-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-chart-live-moves"
   },
   {
    "id": "shotcraft:data/gauge-readout-moves",
@@ -14402,11 +14415,12 @@
    ],
    "form": "data",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-gauge-readout-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/data/gauge-readout-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-gauge-readout-moves"
   },
   {
    "id": "shotcraft:data/scroll-brake-moves",
@@ -14419,11 +14433,12 @@
    ],
    "form": "data",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-scroll-brake-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/data/scroll-brake-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-scroll-brake-moves"
   },
   {
    "id": "shotcraft:data/timeline-travel",
@@ -14436,11 +14451,12 @@
    ],
    "form": "data",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-timeline-travel",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/data/timeline-travel.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-timeline-travel"
   },
   {
    "id": "shotcraft:effects/assemble-then-type-flyin",
@@ -14453,11 +14469,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-assemble-then-type-flyin",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/assemble-then-type-flyin.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-assemble-then-type-flyin"
   },
   {
    "id": "shotcraft:effects/aurora-bloom-bg-flip",
@@ -14470,11 +14487,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-aurora-bloom-bg-flip",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/aurora-bloom-bg-flip.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-aurora-bloom-bg-flip"
   },
   {
    "id": "shotcraft:effects/brand-frame-snap",
@@ -14487,11 +14505,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-brand-frame-snap",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/brand-frame-snap.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-brand-frame-snap"
   },
   {
    "id": "shotcraft:effects/fui-hud-moves",
@@ -14504,11 +14523,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-fui-hud-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/fui-hud-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-fui-hud-moves"
   },
   {
    "id": "shotcraft:effects/glow-flyline-moves",
@@ -14521,11 +14541,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-glow-flyline-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/glow-flyline-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-glow-flyline-moves"
   },
   {
    "id": "shotcraft:effects/icon-performance-moves",
@@ -14538,11 +14559,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-icon-performance-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/icon-performance-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-icon-performance-moves"
   },
   {
    "id": "shotcraft:effects/impact-feedback",
@@ -14555,11 +14577,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-impact-feedback",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/impact-feedback.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-impact-feedback"
   },
   {
    "id": "shotcraft:effects/light-play-moves",
@@ -14572,11 +14595,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-light-play-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/light-play-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-light-play-moves"
   },
   {
    "id": "shotcraft:effects/radial-ripple-phone-chips",
@@ -14589,11 +14613,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-radial-ripple-phone-chips",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/radial-ripple-phone-chips.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-radial-ripple-phone-chips"
   },
   {
    "id": "shotcraft:effects/riso-print-hits",
@@ -14606,11 +14631,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-riso-print-hits",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/riso-print-hits.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-riso-print-hits"
   },
   {
    "id": "shotcraft:effects/scan-bracket-sweep",
@@ -14623,11 +14649,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-scan-bracket-sweep",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/scan-bracket-sweep.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-scan-bracket-sweep"
   },
   {
    "id": "shotcraft:effects/scanline-annotate-focus",
@@ -14640,11 +14667,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-scanline-annotate-focus",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/scanline-annotate-focus.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-scanline-annotate-focus"
   },
   {
    "id": "shotcraft:effects/scanline-assemble-flyin",
@@ -14657,11 +14685,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-scanline-assemble-flyin",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/scanline-assemble-flyin.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-scanline-assemble-flyin"
   },
   {
    "id": "shotcraft:effects/slam-entrance-moves",
@@ -14674,11 +14703,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-slam-entrance-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/slam-entrance-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-slam-entrance-moves"
   },
   {
    "id": "shotcraft:effects/spotlight-sweep-moves",
@@ -14691,11 +14721,12 @@
    ],
    "form": "effects",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-spotlight-sweep-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/effects/spotlight-sweep-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-spotlight-sweep-moves"
   },
   {
    "id": "shotcraft:interaction/autolayout-gap-dial",
@@ -14708,11 +14739,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-autolayout-gap-dial",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/autolayout-gap-dial.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-autolayout-gap-dial"
   },
   {
    "id": "shotcraft:interaction/canvas-materialize-moves",
@@ -14725,11 +14757,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-canvas-materialize-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/canvas-materialize-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-canvas-materialize-moves"
   },
   {
    "id": "shotcraft:interaction/chip-grid-single-select-blackout",
@@ -14742,11 +14775,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-chip-grid-single-select-blackout",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/chip-grid-single-select-blackout.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-chip-grid-single-select-blackout"
   },
   {
    "id": "shotcraft:interaction/collab-cursor-moves",
@@ -14759,11 +14793,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-collab-cursor-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/collab-cursor-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-collab-cursor-moves"
   },
   {
    "id": "shotcraft:interaction/glass-pill-dictation-typing",
@@ -14776,11 +14811,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-glass-pill-dictation-typing",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/glass-pill-dictation-typing.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-glass-pill-dictation-typing"
   },
   {
    "id": "shotcraft:interaction/hashtag-to-pill-materialize",
@@ -14793,11 +14829,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-hashtag-to-pill-materialize",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/hashtag-to-pill-materialize.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-hashtag-to-pill-materialize"
   },
   {
    "id": "shotcraft:interaction/picker-carousel-feature-cycle",
@@ -14810,11 +14847,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-picker-carousel-feature-cycle",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/picker-carousel-feature-cycle.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-picker-carousel-feature-cycle"
   },
   {
    "id": "shotcraft:interaction/segmented-thumb-hero",
@@ -14827,11 +14865,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-segmented-thumb-hero",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/segmented-thumb-hero.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-segmented-thumb-hero"
   },
   {
    "id": "shotcraft:interaction/theme-switch-moves",
@@ -14844,11 +14883,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-theme-switch-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/theme-switch-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-theme-switch-moves"
   },
   {
    "id": "shotcraft:interaction/type-and-filter",
@@ -14861,11 +14901,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-type-and-filter",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/type-and-filter.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-type-and-filter"
   },
   {
    "id": "shotcraft:interaction/voice-waveform-live",
@@ -14878,11 +14919,12 @@
    ],
    "form": "interaction",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-voice-waveform-live",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/interaction/voice-waveform-live.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-voice-waveform-live"
   },
   {
    "id": "shotcraft:opening/brand-ink-open",
@@ -14895,11 +14937,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-brand-ink-open",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/brand-ink-open.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-brand-ink-open"
   },
   {
    "id": "shotcraft:opening/crane-rise-reveal",
@@ -14912,11 +14955,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-crane-rise-reveal",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/crane-rise-reveal.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-crane-rise-reveal"
   },
   {
    "id": "shotcraft:opening/dataviz-landscape-open",
@@ -14929,11 +14973,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-dataviz-landscape-open",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/dataviz-landscape-open.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-dataviz-landscape-open"
   },
   {
    "id": "shotcraft:opening/fracture",
@@ -14946,11 +14991,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-fracture",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/fracture.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-fracture"
   },
   {
    "id": "shotcraft:opening/icon-field-colorize",
@@ -14963,11 +15009,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-icon-field-colorize",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/icon-field-colorize.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-icon-field-colorize"
   },
   {
    "id": "shotcraft:opening/letterspace-materialize",
@@ -14980,11 +15027,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-letterspace-materialize",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/letterspace-materialize.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-letterspace-materialize"
   },
   {
    "id": "shotcraft:opening/magician-card-flourish",
@@ -14997,11 +15045,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-magician-card-flourish",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/magician-card-flourish.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-magician-card-flourish"
   },
   {
    "id": "shotcraft:opening/orbit-ring-title-open",
@@ -15014,11 +15063,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-orbit-ring-title-open",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/orbit-ring-title-open.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-orbit-ring-title-open"
   },
   {
    "id": "shotcraft:opening/spotlight-hero-card",
@@ -15031,11 +15081,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-spotlight-hero-card",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/spotlight-hero-card.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-spotlight-hero-card"
   },
   {
    "id": "shotcraft:opening/stroke-segment-build",
@@ -15048,11 +15099,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-stroke-segment-build",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/stroke-segment-build.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-stroke-segment-build"
   },
   {
    "id": "shotcraft:opening/text-as-mask",
@@ -15065,11 +15117,12 @@
    ],
    "form": "opening",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-text-as-mask",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/opening/text-as-mask.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-text-as-mask"
   },
   {
    "id": "shotcraft:outro/grain-dissolve",
@@ -15082,11 +15135,12 @@
    ],
    "form": "outro",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-grain-dissolve",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/outro/grain-dissolve.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-grain-dissolve"
   },
   {
    "id": "shotcraft:outro/logo-shrink-wordmark-lockup",
@@ -15099,11 +15153,12 @@
    ],
    "form": "outro",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-logo-shrink-wordmark-lockup",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/outro/logo-shrink-wordmark-lockup.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-logo-shrink-wordmark-lockup"
   },
   {
    "id": "shotcraft:outro/neon-triple-marquee",
@@ -15116,11 +15171,12 @@
    ],
    "form": "outro",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-neon-triple-marquee",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/outro/neon-triple-marquee.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-neon-triple-marquee"
   },
   {
    "id": "shotcraft:outro/outro-group-photo-launch",
@@ -15133,11 +15189,12 @@
    ],
    "form": "outro",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-outro-group-photo-launch",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/outro/outro-group-photo-launch.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-outro-group-photo-launch"
   },
   {
    "id": "shotcraft:outro/ui-strip-away-outro",
@@ -15150,11 +15207,12 @@
    ],
    "form": "outro",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-ui-strip-away-outro",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/outro/ui-strip-away-outro.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-ui-strip-away-outro"
   },
   {
    "id": "shotcraft:outro/ui-to-brand-morph",
@@ -15167,11 +15225,12 @@
    ],
    "form": "outro",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-ui-to-brand-morph",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/outro/ui-to-brand-morph.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-ui-to-brand-morph"
   },
   {
    "id": "shotcraft:rhythm/beat-cut-moves",
@@ -15184,11 +15243,12 @@
    ],
    "form": "rhythm",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-beat-cut-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/rhythm/beat-cut-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-beat-cut-moves"
   },
   {
    "id": "shotcraft:rhythm/beat-step-list-theme-cycle",
@@ -15201,11 +15261,12 @@
    ],
    "form": "rhythm",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-beat-step-list-theme-cycle",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/rhythm/beat-step-list-theme-cycle.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-beat-step-list-theme-cycle"
   },
   {
    "id": "shotcraft:rhythm/panel-grid-moves",
@@ -15218,11 +15279,12 @@
    ],
    "form": "rhythm",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-panel-grid-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/rhythm/panel-grid-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-panel-grid-moves"
   },
   {
    "id": "shotcraft:rhythm/quad-split-parallel-scenes",
@@ -15235,11 +15297,12 @@
    ],
    "form": "rhythm",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-quad-split-parallel-scenes",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/rhythm/quad-split-parallel-scenes.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-quad-split-parallel-scenes"
   },
   {
    "id": "shotcraft:rhythm/rhythm-interrupt-moves",
@@ -15252,11 +15315,12 @@
    ],
    "form": "rhythm",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-rhythm-interrupt-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/rhythm/rhythm-interrupt-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-rhythm-interrupt-moves"
   },
   {
    "id": "shotcraft:rhythm/sakuga-timing-shift",
@@ -15269,11 +15333,12 @@
    ],
    "form": "rhythm",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-sakuga-timing-shift",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/rhythm/sakuga-timing-shift.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-sakuga-timing-shift"
   },
   {
    "id": "shotcraft:rhythm/speed-ramp-freeze",
@@ -15286,11 +15351,12 @@
    ],
    "form": "rhythm",
    "durationFrames": 158,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-speed-ramp-freeze",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/rhythm/speed-ramp-freeze.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-speed-ramp-freeze"
   },
   {
    "id": "shotcraft:rhythm/trailer-grammar-moves",
@@ -15303,11 +15369,12 @@
    ],
    "form": "rhythm",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-trailer-grammar-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/rhythm/trailer-grammar-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-trailer-grammar-moves"
   },
   {
    "id": "shotcraft:transition/bottom-push-stack-wipe",
@@ -15320,11 +15387,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-bottom-push-stack-wipe",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/bottom-push-stack-wipe.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-bottom-push-stack-wipe"
   },
   {
    "id": "shotcraft:transition/card-flip-reveal",
@@ -15337,11 +15405,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-card-flip-reveal",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/card-flip-reveal.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-card-flip-reveal"
   },
   {
    "id": "shotcraft:transition/card-flock-tumble",
@@ -15354,11 +15423,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-card-flock-tumble",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/card-flock-tumble.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-card-flock-tumble"
   },
   {
    "id": "shotcraft:transition/circle-match-iris",
@@ -15371,11 +15441,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-circle-match-iris",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/circle-match-iris.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-circle-match-iris"
   },
   {
    "id": "shotcraft:transition/gradient-transition",
@@ -15388,11 +15459,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-gradient-transition",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/gradient-transition.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-gradient-transition"
   },
   {
    "id": "shotcraft:transition/line-carry-transition",
@@ -15405,11 +15477,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-line-carry-transition",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/line-carry-transition.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-line-carry-transition"
   },
   {
    "id": "shotcraft:transition/mosaic-reframe",
@@ -15422,11 +15495,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-mosaic-reframe",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/mosaic-reframe.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-mosaic-reframe"
   },
   {
    "id": "shotcraft:transition/page-turn-transitions",
@@ -15439,11 +15513,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-page-turn-transitions",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/page-turn-transitions.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-page-turn-transitions"
   },
   {
    "id": "shotcraft:transition/print-texture-transitions",
@@ -15456,11 +15531,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-print-texture-transitions",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/print-texture-transitions.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-print-texture-transitions"
   },
   {
    "id": "shotcraft:transition/shot-transitions",
@@ -15473,11 +15549,12 @@
    ],
    "form": "transition",
    "durationFrames": 130,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-shot-transitions",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/shot-transitions.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-shot-transitions"
   },
   {
    "id": "shotcraft:transition/tear-streak-transitions",
@@ -15490,11 +15567,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-tear-streak-transitions",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/tear-streak-transitions.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-tear-streak-transitions"
   },
   {
    "id": "shotcraft:transition/transition-hidden-cut",
@@ -15507,11 +15585,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-transition-hidden-cut",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/transition-hidden-cut.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-transition-hidden-cut"
   },
   {
    "id": "shotcraft:transition/transition-travel",
@@ -15524,11 +15603,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-transition-travel",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/transition-travel.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-transition-travel"
   },
   {
    "id": "shotcraft:transition/white-flash-logo-simplify-cut",
@@ -15541,11 +15621,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-white-flash-logo-simplify-cut",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/white-flash-logo-simplify-cut.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-white-flash-logo-simplify-cut"
   },
   {
    "id": "shotcraft:transition/wipe-transitions",
@@ -15558,11 +15639,12 @@
    ],
    "form": "transition",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-wipe-transitions",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/transition/wipe-transitions.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-wipe-transitions"
   },
   {
    "id": "shotcraft:typography/blur-slide",
@@ -15575,11 +15657,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-blur-slide",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/blur-slide.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-blur-slide"
   },
   {
    "id": "shotcraft:typography/brace-expand",
@@ -15592,11 +15675,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-brace-expand",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/brace-expand.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-brace-expand"
   },
   {
    "id": "shotcraft:typography/countdown-arc-scatter",
@@ -15609,11 +15693,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-countdown-arc-scatter",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/countdown-arc-scatter.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-countdown-arc-scatter"
   },
   {
    "id": "shotcraft:typography/document-typewriter-reveal",
@@ -15626,11 +15711,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-document-typewriter-reveal",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/document-typewriter-reveal.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-document-typewriter-reveal"
   },
   {
    "id": "shotcraft:typography/flying-words",
@@ -15643,11 +15729,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-flying-words",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/flying-words.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-flying-words"
   },
   {
    "id": "shotcraft:typography/glitch-cycle",
@@ -15660,11 +15747,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-glitch-cycle",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/glitch-cycle.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-glitch-cycle"
   },
   {
    "id": "shotcraft:typography/gradient-word-sweep",
@@ -15677,11 +15765,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-gradient-word-sweep",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/gradient-word-sweep.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-gradient-word-sweep"
   },
   {
    "id": "shotcraft:typography/lead-word-zoom-assemble",
@@ -15694,11 +15783,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-lead-word-zoom-assemble",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/lead-word-zoom-assemble.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-lead-word-zoom-assemble"
   },
   {
    "id": "shotcraft:typography/marker-underline-title",
@@ -15711,11 +15801,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-marker-underline-title",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/marker-underline-title.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-marker-underline-title"
   },
   {
    "id": "shotcraft:typography/outline-word-fill",
@@ -15728,11 +15819,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-outline-word-fill",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/outline-word-fill.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-outline-word-fill"
   },
   {
    "id": "shotcraft:typography/paper-title-card",
@@ -15745,11 +15837,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-paper-title-card",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/paper-title-card.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-paper-title-card"
   },
   {
    "id": "shotcraft:typography/pill-chip-slot-cycle-handled",
@@ -15762,11 +15855,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-pill-chip-slot-cycle-handled",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/pill-chip-slot-cycle-handled.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-pill-chip-slot-cycle-handled"
   },
   {
    "id": "shotcraft:typography/pill-slot-cycle",
@@ -15779,11 +15873,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-pill-slot-cycle",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/pill-slot-cycle.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-pill-slot-cycle"
   },
   {
    "id": "shotcraft:typography/text-column-converge",
@@ -15796,11 +15891,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-text-column-converge",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/text-column-converge.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-text-column-converge"
   },
   {
    "id": "shotcraft:typography/title-demote-to-label",
@@ -15813,11 +15909,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-title-demote-to-label",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/title-demote-to-label.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-title-demote-to-label"
   },
   {
    "id": "shotcraft:typography/type-assembly-moves",
@@ -15830,11 +15927,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-type-assembly-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/type-assembly-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-type-assembly-moves"
   },
   {
    "id": "shotcraft:typography/type-entrance-moves",
@@ -15847,11 +15945,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-type-entrance-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/type-entrance-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-type-entrance-moves"
   },
   {
    "id": "shotcraft:typography/type-rhythm-sync",
@@ -15864,11 +15963,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-type-rhythm-sync",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/type-rhythm-sync.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-type-rhythm-sync"
   },
   {
    "id": "shotcraft:typography/typewriter-moves",
@@ -15881,11 +15981,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-typewriter-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/typewriter-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-typewriter-moves"
   },
   {
    "id": "shotcraft:typography/vertical-word-roll-blur-cycle",
@@ -15898,11 +15999,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-vertical-word-roll-blur-cycle",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/vertical-word-roll-blur-cycle.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-vertical-word-roll-blur-cycle"
   },
   {
    "id": "shotcraft:typography/word-relay-filmstrip",
@@ -15915,11 +16017,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-word-relay-filmstrip",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/word-relay-filmstrip.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-word-relay-filmstrip"
   },
   {
    "id": "shotcraft:typography/word-relay-geometry",
@@ -15932,11 +16035,12 @@
    ],
    "form": "typography",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-word-relay-geometry",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/typography/word-relay-geometry.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-word-relay-geometry"
   },
   {
    "id": "shotcraft:ui-entrance/avatar-bracket-carousel",
@@ -15949,11 +16053,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-avatar-bracket-carousel",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/avatar-bracket-carousel.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-avatar-bracket-carousel"
   },
   {
    "id": "shotcraft:ui-entrance/bezier-source-converge-merge",
@@ -15966,11 +16071,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-bezier-source-converge-merge",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/bezier-source-converge-merge.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-bezier-source-converge-merge"
   },
   {
    "id": "shotcraft:ui-entrance/card-stack",
@@ -15983,11 +16089,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-card-stack",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/card-stack.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-card-stack"
   },
   {
    "id": "shotcraft:ui-entrance/carousel-3d",
@@ -16000,11 +16107,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-carousel-3d",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/carousel-3d.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-carousel-3d"
   },
   {
    "id": "shotcraft:ui-entrance/cloner-depth-echo",
@@ -16017,11 +16125,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-cloner-depth-echo",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/cloner-depth-echo.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-cloner-depth-echo"
   },
   {
    "id": "shotcraft:ui-entrance/deck-deal-flyin",
@@ -16034,11 +16143,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-deck-deal-flyin",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/deck-deal-flyin.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-deck-deal-flyin"
   },
   {
    "id": "shotcraft:ui-entrance/doc-park-left-pill-deal",
@@ -16051,11 +16161,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-doc-park-left-pill-deal",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/doc-park-left-pill-deal.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-doc-park-left-pill-deal"
   },
   {
    "id": "shotcraft:ui-entrance/draw-svg-trace",
@@ -16068,11 +16179,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-draw-svg-trace",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/draw-svg-trace.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-draw-svg-trace"
   },
   {
    "id": "shotcraft:ui-entrance/element-body-moves",
@@ -16085,11 +16197,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-element-body-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/element-body-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-element-body-moves"
   },
   {
    "id": "shotcraft:ui-entrance/integration-hub-map",
@@ -16102,11 +16215,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-integration-hub-map",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/integration-hub-map.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-integration-hub-map"
   },
   {
    "id": "shotcraft:ui-entrance/list-reveal",
@@ -16119,11 +16233,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-list-reveal",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/list-reveal.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-list-reveal"
   },
   {
    "id": "shotcraft:ui-entrance/list-stack-press",
@@ -16136,11 +16251,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-list-stack-press",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/list-stack-press.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-list-stack-press"
   },
   {
    "id": "shotcraft:ui-entrance/neon-frame-forerun",
@@ -16153,11 +16269,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-neon-frame-forerun",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/neon-frame-forerun.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-neon-frame-forerun"
   },
   {
    "id": "shotcraft:ui-entrance/neon-frame-orbit-drop",
@@ -16170,11 +16287,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-neon-frame-orbit-drop",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/neon-frame-orbit-drop.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-neon-frame-orbit-drop"
   },
   {
    "id": "shotcraft:ui-entrance/page-waterfall-wall",
@@ -16187,11 +16305,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-page-waterfall-wall",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/page-waterfall-wall.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-page-waterfall-wall"
   },
   {
    "id": "shotcraft:ui-entrance/product-card-progressive-assemble",
@@ -16204,11 +16323,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-product-card-progressive-assemble",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/product-card-progressive-assemble.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-product-card-progressive-assemble"
   },
   {
    "id": "shotcraft:ui-entrance/radial-wave",
@@ -16221,11 +16341,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-radial-wave",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/radial-wave.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-radial-wave"
   },
   {
    "id": "shotcraft:ui-entrance/research-card-stack-scroll",
@@ -16238,11 +16359,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-research-card-stack-scroll",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/research-card-stack-scroll.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-research-card-stack-scroll"
   },
   {
    "id": "shotcraft:ui-entrance/row-embed",
@@ -16255,11 +16377,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-row-embed",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/row-embed.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-row-embed"
   },
   {
    "id": "shotcraft:ui-entrance/value-stagger-gradient",
@@ -16272,11 +16395,12 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-value-stagger-gradient",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/value-stagger-gradient.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-value-stagger-gradient"
   },
   {
    "id": "shotcraft:ui-entrance/wall-reveal-moves",
@@ -16289,11 +16413,31 @@
    ],
    "form": "ui-entrance",
    "durationFrames": null,
-   "installable": false,
-   "install": null,
+   "installable": true,
+   "install": "npx shadcn@latest add @ml/shot-wall-reveal-moves",
    "license": "Apache-2.0",
    "upstreamPath": "references/shots/ui-entrance/wall-reveal-moves.md",
-   "repo": "https://github.com/Vincentwei1021/video-shotcraft"
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "registryName": "shot-wall-reveal-moves"
+  },
+  {
+   "id": "shotcraft:ui-entrance/clipcard-looping",
+   "source": "shotcraft",
+   "slug": "clipcard-looping",
+   "title": "clipcard-looping",
+   "tagline": "ClipCard 循环叠放（上游有 demo 但无配方卡）",
+   "narrative": [
+    "ui-entrance"
+   ],
+   "form": "ui-entrance",
+   "durationFrames": 120,
+   "installable": true,
+   "registryName": "shot-clipcard-looping",
+   "install": "npx shadcn@latest add @ml/shot-clipcard-looping",
+   "license": "Apache-2.0",
+   "upstreamPath": "demos/ui-entrance/clipcard-looping/ClipCardLooping.tsx",
+   "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+   "note": "无配方卡（上游未提供 .md）"
   }
  ]
 }

@@ -1,8 +1,8 @@
 # motion-library
 
-一个动效素材库：**949 条动效效果的源码、配方卡与可安装 registry**。
+一个动效素材库：**950 条动效效果的源码、配方卡与可安装 registry**。
 内容来自 [Remocn](https://github.com/Remocn/remocn)（825 条，MIT）与
-[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)（124 条，Apache-2.0），
+[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)（125 条，Apache-2.0），
 本仓库做统一收录、归一化分类与**自有 registry 分发**。
 
 - 在线浏览：https://remotion.shadouyou.cloud
@@ -30,10 +30,13 @@
 ### 2. 装
 
 ```bash
-npx shadcn@latest add @ml/milestone-roll
+npx shadcn@latest add @ml/milestone-roll        # remocn 组件
+npx shadcn@latest add @ml/shot-crash-zoom-punch # shotcraft 镜头（注意 shot- 前缀）
 ```
 
-依赖会**自动递归安装**（`@ml/frame-rate`、`@ml/timeline`、`@ml/glide`、`@ml/gsh` 等基座包会一起进来）。
+依赖会**自动递归安装**：
+- remocn 条目 → `@ml/frame-rate`、`@ml/timeline`、`@ml/glide`、`@ml/gsh`
+- shotcraft 条目 → `@ml/shotcraft-core`（8 个共享 fixture + live-layout + ClipCard）
 
 也可以直接用 URL，不必配置命名空间：
 
@@ -82,12 +85,34 @@ motion-library/
 
 ## 两种内容，可安装性不同
 
-| 来源 | 条数 | 可 `shadcn add` | 说明 |
-|---|---:|---|:---|
-| remocn | 825 | ✅ | 上游本身就是 shadcn registry，本仓库只改写路径与依赖命名空间 |
-| video-shotcraft | 124 | ❌ **暂不可装** | 上游是「配方 markdown + 裸 demo TSX」，不是 registry 格式。`src/shotcraft/` 目前仅供阅读与参考实现 |
+| 来源 | 条数 | 可 `shadcn add` | 命名 | 说明 |
+|---|---:|---|:---:|---|
+| remocn | 825 | ✅ | `<slug>` | 上游本身就是 shadcn registry，只改写路径与依赖命名空间 |
+| video-shotcraft | 125 | ✅ | **`shot-<slug>`** | 上游不是 registry 格式，本仓库做了封装（见下） |
 
-`docs/index.json` 里每条都有 `installable` 布尔值，别按 slug 猜。
+**为什么 shotcraft 要加 `shot-` 前缀**：与 remocn 的 slug 有撞名（`grain-dissolve`），
+且 remocn 本身就有 `shot-answers` / `shot-clock` 这两个名字，统一加前缀最不容易出错。
+生成器里有**碰撞守卫**，一旦目标文件名被其它来源占用会直接中止而不是覆盖。
+
+`docs/index.json` 里每条都有 `installable` 与 `install` 字段，别按 slug 猜。
+
+---
+
+## shotcraft 的封装方式
+
+上游的 demo 用相对路径引共享 fixture，装进项目后会断。本仓库的处理：
+
+```
+demo 里的  ../../_fixtures/Polish          →  @/lib/shotcraft/Polish
+           ../../_textures/live-layout.json →  @/lib/shotcraft/live-layout.json
+           ../../../assets/lib/ClipCard     →  @/lib/shotcraft/clip-card
+```
+
+8 个共享文件（Brand / Look / Polish / Fixtures / Motion / PageCam2D / live-layout.json / clip-card）
+打成一个基座包 `@ml/shotcraft-core`，所有 shot 条目 `registryDependencies` 指向它。
+
+生成器：[`scripts/build-shotcraft-registry.mjs`](./scripts/build-shotcraft-registry.mjs)。
+`registry/` 是生成物，改逻辑请改脚本。
 
 ---
 
@@ -156,8 +181,8 @@ Remotion 的打包器**不读** tsconfig paths，还需在 `remotion.config.ts` 
 
 ## 路线图
 
-- [ ] 把 shotcraft 的 124 条封装为 registry 条目（需处理 `_fixtures` 相对路径与共享依赖）
-- [ ] 修正 remocn 条目的上游路径（当前 `provenance.path` 指向本仓库镜像路径）
+- [x] 把 shotcraft 的 125 条封装为 registry 条目（相对路径改写 + `@ml/shotcraft-core` 基座包）
+- [x] 修正 remocn 条目的上游路径（`docs/index.json` 的 `upstreamPath` 已是 `registry/remocn/...`）
 - [ ] 从 demo 源码回填 shotcraft 的真实时长（当前 120/124 缺失，预览会被截断）
 - [ ] 重新校准 remocn 的叙事角色推导（当前 95.4% 等于技术形态的别名）
 - [ ] 回填上游人读标题（当前 949/949 的 `title` 等于 `slug`）

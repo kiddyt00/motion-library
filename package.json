@@ -5,13 +5,25 @@
   "type": "module",
   "description": "A curated motion-effect library: 949 effects from remocn (MIT) and video-shotcraft (Apache-2.0), served as a self-hosted shadcn registry under the @ml namespace.",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/kiddyt00/motion-library.git" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kiddyt00/motion-library.git"
+  },
   "homepage": "https://remotion.shadouyou.cloud",
   "scripts": {
-    "sync": "node scripts/sync.mjs",
-    "sync:check": "node scripts/sync.mjs --check",
+    "sync": "node scripts/sync.mjs && node scripts/build-shotcraft-registry.mjs",
+    "sync:remocn": "node scripts/sync.mjs",
+    "sync:shotcraft": "node scripts/build-shotcraft-registry.mjs",
+    "sync:check": "node scripts/sync.mjs --check && node scripts/build-shotcraft-registry.mjs --check",
     "serve": "python3 -m http.server 8099",
-    "stats": "node -e \"const i=require('./docs/index.json');console.log('entries',i.count);console.log(Object.entries(i.sources).map(([k,v])=>k+': '+v.count+' ('+v.license+')').join('\\n'))\""
+    "stats": "node -e \"const i=require('./docs/index.json');console.log('entries',i.count);console.log('installable',i.entries.filter(e=>e.installable).length);console.log(Object.entries(i.sources).map(([k,v])=>k+': '+v.count+' ('+v.license+')').join('\\n'))\""
   },
-  "files": ["registry", "src", "docs", "licenses", "NOTICE", "LICENSE"]
+  "files": [
+    "registry",
+    "src",
+    "docs",
+    "licenses",
+    "NOTICE",
+    "LICENSE"
+  ]
 }
