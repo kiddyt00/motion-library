@@ -17,10 +17,22 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 
 const HERE = import.meta.dirname;
+/** 向上最多 4 层找 docs/index.json —— 不写死层级，移动目录也不会坏 */
+function findRepoIndex() {
+  let d = HERE;
+  for (let i = 0; i < 4; i++) {
+    const c = path.join(d, "docs", "index.json");
+    if (existsSync(c)) return c;
+    const up = path.dirname(d);
+    if (up === d) break;
+    d = up;
+  }
+  return null;
+}
 const CANDIDATES = [
-  process.env.MOTION_LIBRARY_INDEX,                     // 显式指定
-  path.join(HERE, "..", "data", "index.json"),          // 装成独立 skill 后自带的副本
-  path.join(HERE, "..", "..", "docs", "index.json"),    // 在仓库里直接跑
+  process.env.MOTION_LIBRARY_INDEX,                 // 显式指定
+  path.join(HERE, "..", "data", "index.json"),      // 装成独立 skill 后自带的副本
+  findRepoIndex(),                                  // 在仓库里直接跑（向上搜）
   path.join(process.cwd(), "docs", "index.json"),
 ];
 const REMOTE = "https://remotion.shadouyou.cloud/library.json";

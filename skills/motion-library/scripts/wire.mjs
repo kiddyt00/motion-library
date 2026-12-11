@@ -30,12 +30,21 @@ const SRC = path.join(DEST, "src");
    注意：多数组件用 useVideoConfig() 自适应时长，所以 2 不是"唯一正确值"，
    而是"原作者意图的长度"，用户可自行改 durationInFrames。 */
 const META = await (async () => {
-  for (const c of [
-    path.join(import.meta.dirname, "..", "data", "index.json"),
-    path.join(import.meta.dirname, "..", "..", "docs", "index.json"),
-  ]) if (existsSync(c)) return JSON.parse(await readFile(c, "utf8"));
+  // 向上最多 4 层找 docs/index.json（不写死层级，目录移动不会坏）
+  let d = import.meta.dirname;
+  for (let i = 0; i < 4; i++) {
+    const c = path.join(d, "docs", "index.json");
+    if (existsSync(c)) return JSON.parse(await readFile(c, "utf8"));
+    const up = path.dirname(d);
+    if (up === d) break;
+    d = up;
+  }
+  // 装成独立 skill 时用自带的副本
+  const self = path.join(import.meta.dirname, "..", "data", "index.json");
+  if (existsSync(self)) return JSON.parse(await readFile(self, "utf8"));
   return null;
 })();
+if (META) console.log(`[wire] 时长数据源：${META.count ?? META.entries?.length ?? "?"} 条`);
 const metaDur = (slug) => {
   const e = META?.entries?.find((x) => x.slug === slug);
   return e?.durationFrames ?? null;

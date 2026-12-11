@@ -9,7 +9,7 @@
 set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
-REPO="$(cd "$HERE/.." && pwd)"
+REPO="$(cd "$HERE/../.." && pwd)"
 DEST="${DSH_SKILLS_DIR:-$HOME/.dsh/skills}/motion-library"
 LIST=0; [ "${1:-}" = "--list" ] && LIST=1
 

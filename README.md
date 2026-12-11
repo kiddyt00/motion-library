@@ -74,18 +74,18 @@ import { MilestoneRoll } from "@/components/remocn/milestone-roll";
 
 ---
 
-## 装了之后怎么用（skill）
+## 装了之后怎么用（接线）
 
-`npx shadcn add` 只把源码放进项目，**不会自动变成能渲染的片子**。`skill/` 补齐这一段：
+`npx shadcn add` 只把源码放进项目，**不会自动变成能渲染的片子**。`skills/motion-library/` 补齐这一段：
 
 ```bash
-bash skill/install.sh                      # 装到 ~/.dsh/skills/motion-library
+bash skills/motion-library/install.sh                      # 装到 ~/.dsh/skills/motion-library
 
 # 选：中文说需求
-node skill/scripts/pick.mjs "数字滚动 计数器" --max-seconds 5
+node skills/motion-library/scripts/pick.mjs "数字滚动 计数器" --max-seconds 5
 
 # 建工程 + 装组件 + 自动接线（含依赖版本对齐）
-bash skill/scripts/scaffold.sh ./my-video --install confetti,a-to-z
+bash skills/motion-library/scripts/scaffold.sh ./my-video --install confetti,a-to-z
 
 # 出片
 cd my-video && npx remotion render src/index.ts AToZ out/video.mp4
@@ -93,12 +93,12 @@ cd my-video && npx remotion render src/index.ts AToZ out/video.mp4
 
 | 文件 | 干什么 |
 |---|---|
-| `skill/scripts/pick.mjs` | 中文语义检索 `docs/index.json`，给候选 + 时长 + **不适用→换谁** + 安装命令。零外部依赖 |
-| `skill/scripts/scaffold.sh` | 建最小 Remotion 工程，**预置 react/react-dom 同版本**（消灭 ERESOLVE） |
-| `skill/scripts/wire.mjs` | 把装进来的组件接成 `<Composition>`（正确处理导出名、时长、fps 换算） |
-| `skill/SKILL.md` | 六个接线坑的具体症状与修法 |
+| `skills/motion-library/scripts/pick.mjs` | 中文语义检索 `docs/index.json`，给候选 + 时长 + **不适用→换谁** + 安装命令。零外部依赖 |
+| `skills/motion-library/scripts/scaffold.sh` | 建最小 Remotion 工程，**预置 react/react-dom 同版本**（消灭 ERESOLVE） |
+| `skills/motion-library/scripts/wire.mjs` | 把装进来的组件接成 `<Composition>`（正确处理导出名、时长、fps 换算） |
+| `skills/motion-library/SKILL.md` | 六个接线坑的具体症状与修法 |
 
-### 六个接线坑（都在 SKILL.md 里有详细修法）
+### 六个接线坑（都在 skills/motion-library/SKILL.md 里有详细修法）
 
 1. `react` 与 `react-dom` 版本不一致 → npm **ERESOLVE**
 2. Remotion 打包器**不读** tsconfig 的 `paths` → 要在 `remotion.config.ts` 再配一次
