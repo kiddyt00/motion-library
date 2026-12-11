@@ -183,6 +183,6 @@ Remotion 的打包器**不读** tsconfig paths，还需在 `remotion.config.ts` 
 
 - [x] 把 shotcraft 的 125 条封装为 registry 条目（相对路径改写 + `@ml/shotcraft-core` 基座包）
 - [x] 修正 remocn 条目的上游路径（`docs/index.json` 的 `upstreamPath` 已是 `registry/remocn/...`）
-- [ ] 从 demo 源码回填 shotcraft 的真实时长（当前 120/124 缺失，预览会被截断）
-- [ ] 重新校准 remocn 的叙事角色推导（当前 95.4% 等于技术形态的别名）
-- [ ] 回填上游人读标题（当前 949/949 的 `title` 等于 `slug`）
+- [x] 从 demo 源码回填 shotcraft 的真实时长（122 条来自 `*_DURATION`，4 条来自配方 frontmatter，**0 残留**）
+- [x] 重新校准 remocn 的叙事角色推导（改为分类底图 + 关键词，上限 2 个角色，19 条诚实标为未归类）
+- [x] 回填上游人读标题（824 条从 registry `title` 回填，如 `a-to-z` → `a to Z`）
