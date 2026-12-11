@@ -16473,8 +16473,8 @@
    "id": "shotcraft:ui-entrance/clipcard-looping",
    "source": "shotcraft",
    "slug": "clipcard-looping",
-   "title": "clipcard-looping",
-   "tagline": "ClipCard 循环叠放（上游有 demo 但无配方卡）",
+   "title": "ClipCard Looping",
+   "tagline": "ClipCard 交叉淡化循环回归卡（上游有 demo 但无配方卡）",
    "narrative": [
     "ui-entrance"
    ],
