@@ -1,0 +1,54 @@
+# NOTICE
+
+本仓库（motion-library）收录并再分发了下列第三方作品。
+本文件按 **Apache License 2.0 §4(b)(d)** 与 **MIT** 的归属要求编写。
+
+分发方：yingtie（本仓库维护者，非上游作者）
+快照日期：2026-12-11
+
+---
+
+## 1. remocn
+
+- 名称：Remocn — shadcn/ui components for Remotion videos
+- 上游仓库：https://github.com/Remocn/remocn
+- 官网：https://remocn.dev
+- 版权：Copyright (c) 2026 Remocn
+- 许可：**MIT**（全文见 [`licenses/LICENSE-remocn.txt`](./licenses/LICENSE-remocn.txt)）
+- 收录范围：`src/remocn/`（825 个组件）、`src/lib/`（共享基座包）、`registry/` 中对应的 719 个条目
+
+### 本仓库对其所做的修改
+
+1. **路径改写**：registry 条目 `files[].path` 由 `registry/remocn/<name>/<file>` 改为本仓库布局 `src/remocn/<name>/<file>`（`files[].target` 保持上游原值，安装落点不变）。
+2. **依赖重写**：`registryDependencies` 由 `@remocn/<pkg>` 改为 `@ml/<pkg>`，指向本仓库自托管的同内容基座包。
+3. **新增元数据**：每个条目加 `meta.libSyncedAt`、`meta.upstream` 两个非 schema 必需字段，用于本地同步比对（shadcn CLI 会忽略）。
+4. **组件源码内容未做任何修改**，与上游快照逐字节一致。
+
+---
+
+## 2. video-shotcraft
+
+- 名称：video-shotcraft — AI Video Skill for Claude Code & Codex
+- 上游仓库：https://github.com/Vincentwei1021/video-shotcraft
+- 官网：https://vincentwei1021.github.io/video-shotcraft/
+- 版权：Copyright Vincentwei1021 及贡献者
+- 许可：**Apache License 2.0**（全文见 [`licenses/LICENSE-shotcraft.txt`](./licenses/LICENSE-shotcraft.txt)）
+- 收录范围：`src/shotcraft/`（158 个 demo 组件与 `_fixtures`）、`src/recipes/`（124 份镜头配方 markdown）、`src/assets/lib/`（共享组件）
+
+> 上游仓库未提供 `NOTICE` 文件，故本仓库无第三方向上 NOTICE 需要转述（Apache-2.0 §4(d) 仅在上游存在 NOTICE 时触发）。
+
+### 本仓库对其所做的修改
+
+1. **仅做收录与目录重组**：文件从上游 `demos/`、`references/shots/`、`assets/lib/` 平移到本仓库 `src/shotcraft/`、`src/recipes/`、`src/assets/lib/`。
+2. **未修改任何 demo 组件或配方文档的源码内容**，与上游快照逐字节一致。
+3. **尚未封装为可安装的 registry 条目** —— `src/shotcraft/` 目前仅作阅读参考，不能通过 `npx shadcn add` 安装。封装计划见 README 的「路线图」。
+
+---
+
+## 3. 引用关系说明
+
+本仓库内容均来自上述两个上游仓库的 MIT / Apache-2.0 授权再分发。
+本仓库**不是**上述项目的官方分发渠道，也未获得其背书。
+上游若有更新，本仓库不会自动跟进；同步时间见每个 registry 条目的 `meta.libSyncedAt`。
+
+如你是权利方并认为本仓库的再分发不适当，请通过仓库 Issue 联系，我会立即移除相应内容。

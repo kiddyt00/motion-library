@@ -1,0 +1,137 @@
+# motion-library
+
+一个动效素材库：**949 条动效效果的源码、配方卡与可安装 registry**。
+内容来自 [Remocn](https://github.com/Remocn/remocn)（825 条，MIT）与
+[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)（124 条，Apache-2.0），
+本仓库做统一收录、归一化分类与**自有 registry 分发**。
+
+- 在线浏览：https://remotion.shadouyou.cloud
+- 本仓库的 registry 地址：`https://remotion.shadouyou.cloud/r/{name}.json`
+- 命名空间：`@ml`
+
+> ⚠️ 本仓库**不是**上游官方渠道。许可与归属见 [LICENSE](./LICENSE) 与 [NOTICE](./NOTICE)。
+
+---
+
+## 安装一条动效
+
+### 1. 在项目里配置 registry（一次性）
+
+`components.json`：
+
+```json
+{
+  "registries": {
+    "@ml": "https://remotion.shadouyou.cloud/r/{name}.json"
+  }
+}
+```
+
+### 2. 装
+
+```bash
+npx shadcn@latest add @ml/milestone-roll
+```
+
+依赖会**自动递归安装**（`@ml/frame-rate`、`@ml/timeline`、`@ml/glide`、`@ml/gsh` 等基座包会一起进来）。
+
+也可以直接用 URL，不必配置命名空间：
+
+```bash
+npx shadcn@latest add https://remotion.shadouyou.cloud/r/milestone-roll.json
+```
+
+### 3. 用什么
+
+装完源码落在 `components/remocn/<name>/`，**归你所有、可直接改**：
+
+```tsx
+import { MilestoneRoll } from "@/components/remocn/milestone-roll";
+
+<MilestoneRoll unit="renders" />
+```
+
+> 需要 `npx shadcn@latest`（命名空间是 CLI 3.0+ 特性）。旧版会失败。
+
+---
+
+## 目录
+
+```
+motion-library/
+├── registry/            839 个可安装条目（shadcn registry 格式，可直接静态托管）
+│   ├── milestone-roll.json          组件条目（files[].content 已内联）
+│   ├── frame-rate.json              基座包（被 716 个条目引用）
+│   ├── timeline.json                基座包（603）
+│   ├── glide.json                   基座包（569）
+│   └── gsh.json                     基座包（135，67 文件的 WebGPU 着色器引擎）
+├── src/
+│   ├── remocn/          825 个组件源码（供人直接阅读，非安装路径）
+│   ├── lib/             共享基座包源码
+│   ├── shotcraft/       158 个 demo 组件 + _fixtures（**尚未可安装**）
+│   ├── recipes/         124 份镜头配方 markdown（中文动效拆解）
+│   └── assets/          shotcraft 共享组件
+├── docs/index.json      949 条归一化目录（供站点 / agent / MCP 使用）
+├── licenses/            上游许可全文
+├── scripts/sync.mjs     从上游重新同步并重建 registry
+├── LICENSE              MIT（本仓库自身）+ 三种许可的目录对应表
+└── NOTICE               上游归属与修改声明
+```
+
+---
+
+## 两种内容，可安装性不同
+
+| 来源 | 条数 | 可 `shadcn add` | 说明 |
+|---|---:|---|:---|
+| remocn | 825 | ✅ | 上游本身就是 shadcn registry，本仓库只改写路径与依赖命名空间 |
+| video-shotcraft | 124 | ❌ **暂不可装** | 上游是「配方 markdown + 裸 demo TSX」，不是 registry 格式。`src/shotcraft/` 目前仅供阅读与参考实现 |
+
+`docs/index.json` 里每条都有 `installable` 布尔值，别按 slug 猜。
+
+---
+
+## 分类
+
+两个来源的分类**不是同一个维度**，所以保留为两个独立轴，不做合并：
+
+| 轴 | 来源 | 含义 | 例子 |
+|---|---|---|---|
+| **叙事角色** | shotcraft 原生 | 在片子里承担什么职责 | `opening` `typography` `ui-entrance` `camera` `data` `interaction` `transition` `rhythm` `light-emphasis` `outro` |
+| **技术形态** | remocn 原生 | 用什么技术做的 | `Typography` `Numbers` `Shaders` `Filters` `Captions` …（20 类） |
+
+拆开才能问「**开场类里有哪些是 Shader 做的**」。
+
+⚠️ remocn 侧的叙事角色是**推导值**（`docs/index.json` 未标注，源头数据里标 `narrativeSource: "derived"`），
+因为上游只提供技术形态，没有叙事角色。
+
+---
+
+## 同步上游
+
+```bash
+node scripts/sync.mjs            # 重新拉上游 -> 重建 registry/ -> 更新 docs/index.json
+node scripts/sync.mjs --check    # 只比对，不写入（看哪些条目上游变了）
+```
+
+每个 registry 条目带 `meta.libSyncedAt` 与 `meta.upstream`，可用于比对。
+
+> 本仓库是**快照分发**：上游更新不会自动流过来。装到项目里的是你安装那一刻的版本。
+
+---
+
+## 你要注意的三件事
+
+1. **归你所有 ≠ 官方支持**。装出问题请先看上游仓库；本仓库只保证「与快照时刻的上游逐字节一致」。
+2. **许可证不同**：`src/remocn/` 与相关 registry 条目是 **MIT**；`src/shotcraft/`、`src/recipes/`、`src/assets/` 是 **Apache-2.0**。商用前请分别确认。
+3. **不要改 `registry/*.json` 的手写内容**。它们是生成物，重新同步会被覆盖；要改请改 `scripts/sync.mjs`。
+
+---
+
+## 路线图
+
+- [ ] 把 shotcraft 的 124 条封装为 registry 条目（需处理 `_fixtures` 相对路径与共享依赖）
+- [ ] 修正 remocn 条目的上游路径（当前 `provenance.path` 指向本仓库镜像路径）
+- [ ] 从 demo 源码回填 shotcraft 的真实时长（当前 120/124 缺失，预览会被截断）
+- [ ] 重新校准 remocn 的叙事角色推导（当前 95.4% 等于技术形态的别名）
+- [ ] 回填上游人读标题（当前 949/949 的 `title` 等于 `slug`）
