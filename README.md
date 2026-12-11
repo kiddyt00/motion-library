@@ -74,6 +74,41 @@ import { MilestoneRoll } from "@/components/remocn/milestone-roll";
 
 ---
 
+## 装了之后怎么用（skill）
+
+`npx shadcn add` 只把源码放进项目，**不会自动变成能渲染的片子**。`skill/` 补齐这一段：
+
+```bash
+bash skill/install.sh                      # 装到 ~/.dsh/skills/motion-library
+
+# 选：中文说需求
+node skill/scripts/pick.mjs "数字滚动 计数器" --max-seconds 5
+
+# 建工程 + 装组件 + 自动接线（含依赖版本对齐）
+bash skill/scripts/scaffold.sh ./my-video --install confetti,a-to-z
+
+# 出片
+cd my-video && npx remotion render src/index.ts AToZ out/video.mp4
+```
+
+| 文件 | 干什么 |
+|---|---|
+| `skill/scripts/pick.mjs` | 中文语义检索 `docs/index.json`，给候选 + 时长 + **不适用→换谁** + 安装命令。零外部依赖 |
+| `skill/scripts/scaffold.sh` | 建最小 Remotion 工程，**预置 react/react-dom 同版本**（消灭 ERESOLVE） |
+| `skill/scripts/wire.mjs` | 把装进来的组件接成 `<Composition>`（正确处理导出名、时长、fps 换算） |
+| `skill/SKILL.md` | 六个接线坑的具体症状与修法 |
+
+### 六个接线坑（都在 SKILL.md 里有详细修法）
+
+1. `react` 与 `react-dom` 版本不一致 → npm **ERESOLVE**
+2. Remotion 打包器**不读** tsconfig 的 `paths` → 要在 `remotion.config.ts` 再配一次
+3. 多数组件时长**不在源码里**（用 `useVideoConfig()` 自适应），只有 94 个有 `*_DURATION`
+4. 导出名不能盲信（`caret-swap` 第一个导出是工具函数 `caretSwapLength`）
+5. 503 条要 `@remotion/google-fonts`，42 条要 `@remotion/transitions`
+6. `gsh` 是 WebGPU 着色器引擎（134 条目 / 67 文件），无 GPU 时降级
+
+---
+
 ## 目录
 
 ```
@@ -145,39 +180,6 @@ demo 里的  ../../_fixtures/Polish          →  @/lib/shotcraft/Polish
 
 ⚠️ remocn 侧的叙事角色是**推导值**（`docs/index.json` 未标注，源头数据里标 `narrativeSource: "derived"`），
 因为上游只提供技术形态，没有叙事角色。
-
----
-
-## 适配性字段（适合 / 不适合）
-
-每条都回答两个问题：**这片子缺什么就该找它**、**为什么不是它的近邻**。
-
-| 字段 | 类型 | 含义 | 值来自 |
-|---|---|---|---|
-| `useFor` | string | 适合什么：哪种片子、哪个节拍 | shotcraft 原配方 / remocn 上游 `use` |
-| `avoidFor` | string | 不适合什么 + 换成谁 | shotcraft 125 条为人工撰写；remocn 为上游 `avoid` |
-| `useTags` | string[] | 3 个短标签，给检索用 | 人工撰写 |
-| `beat` | string | 节拍位：`钩子` `铺垫` `演示` `过渡` `收尾` | 人工撰写 |
-
-```json
-{
-  "slug": "wipe-transitions",
-  "useFor": "新旧页都不动、一条几何边界扫过完成交接的通用转场；不依赖构图里有合适元素",
-  "avoidFor": "不是需要元素亲缘的转场（→ `circle-match-iris`）；也不是高能爆点（→ `tear-streak-transitions`）。它是「哪儿都能用」的兜底，不是亮点。",
-  "useTags": ["几何擦除", "通用转场", "不用构图"],
-  "beat": "过渡"
-}
-```
-
-写法规矩（借自 [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) 的 `STYLE.md` §1）：
-
-- **正向一句 + 三条「不是」**。只写「适合」等于没写——九成误用发生在近邻之间，不是发生在八竿子打不着的东西之间。
-- **`avoidFor` 里的反引号只有一个含义：本库组件 slug**。参数写 `props.x`，示例值写「」，否则下游分不清它是不是可跳转的组件。
-- **指针必须指得着**。`→ `slug`` 必须能在 `docs/index.json` 里查到，指不到就别写——指向不存在的组件比不指更糟。
-
-覆盖情况：950 条里 **125 条**（video-shotcraft）是人工撰写的完整四件套；
-remocn 的 825 条目前只有上游那一句英文 `use` / `avoid`，还没有结构化的「三条不是」。
-**上游没有的字段一律留空，不推导**——推导出来的「不适合」会直接把选型带偏。
 
 ---
 
