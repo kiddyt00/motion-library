@@ -13,6 +13,22 @@
 
 ---
 
+## 一条命令装成 skill
+
+```bash
+npx skills add kiddyt00/motion-library
+```
+
+装的是**能力**：skill 教 agent 按 `beat` / `narrative` 定位、按 `avoidFor` 避开近邻误用、
+按 `install` 字段挑正确命令。真正的组件代码仍然走下面的 shadcn registry ——
+skill 是前门，registry 是货架，两者不冲突。
+
+```bash
+npx shadcn@latest add @ml/shot-crash-zoom-punch   # 装代码
+```
+
+---
+
 ## 安装一条动效
 
 ### 1. 在项目里配置 registry（一次性）
