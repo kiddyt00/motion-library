@@ -1,5 +1,8 @@
 # motion-library
 
+> **English summary:** A motion library with 950 effects, a searchable registry, a self-hosted static site, an MCP server and a one-click agent skill. Built with TypeScript and Remotion.
+
+
 一个动效素材库：**950 条动效效果的源码、配方卡与可安装 registry**。
 内容来自 [Remocn](https://github.com/Remocn/remocn)（825 条，MIT）与
 [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)（125 条，Apache-2.0），
